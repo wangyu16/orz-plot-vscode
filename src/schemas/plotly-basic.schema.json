@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Plotly Basic Figure",
+  "description": "Plotly.js figure specification (plotly-basic: bar, scatter, pie, heatmap, histogram)",
+  "type": "object",
+  "properties": {
+    "data": {
+      "description": "Array of trace objects. Each trace defines one series in the chart.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/trace" }
+    },
+    "layout": { "$ref": "#/definitions/layout" },
+    "config": { "$ref": "#/definitions/config" }
+  },
+  "definitions": {
+    "trace": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "description": "Trace type. Must be one of the types supported by plotly-basic.",
+          "type": "string",
+          "enum": ["bar", "scatter", "pie", "heatmap", "histogram"]
+        },
+        "name": { "description": "Trace name shown in the legend.", "type": "string" },
+        "x": { "description": "x-axis data. Array of numbers, strings, or ISO date strings.", "type": "array" },
+        "y": { "description": "y-axis data array.", "type": "array" },
+        "z": { "description": "2D data array for heatmap traces (array of rows).", "type": "array" },
+        "values": { "description": "Pie chart values.", "type": "array", "items": { "type": "number" } },
+        "labels": { "description": "Pie chart labels.", "type": "array", "items": { "type": "string" } },
+        "mode": {
+          "description": "Drawing mode for scatter traces.",
+          "type": "string",
+          "enum": ["lines", "markers", "lines+markers", "text", "none"]
+        },
+        "fill": {
+          "description": "Fill area under the trace.",
+          "type": "string",
+          "enum": ["none", "tozeroy", "tozerox", "tonexty", "tonextx", "toself"]
+        },
+        "hole": {
+          "description": "Donut hole fraction (0 = pie, 0.4 = donut). Only for pie traces.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "nbinsx": { "description": "Suggested number of histogram bins along x.", "type": "number" },
+        "textinfo": {
+          "description": "Text shown on pie slices.",
+          "type": "string",
+          "enum": ["label", "value", "percent", "label+value", "label+percent", "none"]
+        },
+        "showscale": { "description": "Show color scale for heatmap.", "type": "boolean" },
+        "colorscale": {
+          "description": "Color scale name for heatmap / continuous color.",
+          "type": "string",
+          "enum": ["Viridis", "Plasma", "Inferno", "Magma", "Blues", "Reds", "Greens", "RdBu", "Picnic", "Portland", "Jet", "YlOrRd", "YlGnBu", "Greys"]
+        },
+        "marker": { "$ref": "#/definitions/marker" },
+        "line": { "$ref": "#/definitions/lineStyle" }
+      }
+    },
+    "marker": {
+      "type": "object",
+      "properties": {
+        "color": { "description": "Marker color. CSS color string or array of colors.", "type": ["string", "array"] },
+        "colors": { "description": "Array of colors for pie slices.", "type": "array", "items": { "type": "string" } },
+        "size": { "description": "Marker size in px.", "type": ["number", "array"] },
+        "opacity": { "description": "Marker opacity (0–1).", "type": "number", "minimum": 0, "maximum": 1 },
+        "symbol": { "description": "Marker symbol.", "type": "string", "enum": ["circle", "square", "diamond", "cross", "x", "triangle-up", "triangle-down"] },
+        "colorscale": { "description": "Color scale for continuous coloring.", "type": "string" }
+      }
+    },
+    "lineStyle": {
+      "type": "object",
+      "properties": {
+        "color": { "description": "Line color.", "type": "string" },
+        "width": { "description": "Line width in px.", "type": "number" },
+        "dash": { "description": "Line dash style.", "type": "string", "enum": ["solid", "dot", "dash", "longdash", "dashdot", "longdashdot"] }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "object",
+          "properties": {
+            "text": { "description": "Chart title. Supports HTML tags and LaTeX via $...$.", "type": "string" }
+          }
+        },
+        "width": { "description": "Chart width in px.", "type": "number" },
+        "height": { "description": "Chart height in px.", "type": "number" },
+        "paper_bgcolor": { "description": "Canvas background color.", "type": "string" },
+        "plot_bgcolor": { "description": "Plot area background color.", "type": "string" },
+        "showlegend": { "description": "Show or hide the legend.", "type": "boolean" },
+        "barmode": {
+          "description": "Bar chart grouping mode.",
+          "type": "string",
+          "enum": ["group", "stack", "overlay", "relative"]
+        },
+        "bargap": { "description": "Gap between bars (0–1).", "type": "number", "minimum": 0, "maximum": 1 },
+        "colorway": { "description": "Array of default colors for successive traces.", "type": "array", "items": { "type": "string" } },
+        "font": { "$ref": "#/definitions/font" },
+        "margin": { "$ref": "#/definitions/margin" },
+        "xaxis": { "$ref": "#/definitions/axis" },
+        "yaxis": { "$ref": "#/definitions/axis" },
+        "legend": { "$ref": "#/definitions/legend" }
+      }
+    },
+    "axis": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "object",
+          "properties": {
+            "text": { "description": "Axis label. Supports HTML and LaTeX.", "type": "string" }
+          }
+        },
+        "type": { "description": "Axis type.", "type": "string", "enum": ["linear", "log", "date", "category"] },
+        "showgrid": { "description": "Show grid lines.", "type": "boolean" },
+        "gridcolor": { "description": "Grid line color.", "type": "string" },
+        "zeroline": { "description": "Show zero line.", "type": "boolean" },
+        "zerolinecolor": { "description": "Zero line color.", "type": "string" },
+        "showline": { "description": "Show axis line.", "type": "boolean" },
+        "linecolor": { "description": "Axis line color.", "type": "string" },
+        "ticks": { "description": "Tick placement.", "type": "string", "enum": ["outside", "inside", ""] },
+        "tickformat": { "description": "d3 format string, e.g. '.2f', ',', '%Y-%m'.", "type": "string" },
+        "tickcolor": { "description": "Tick mark color.", "type": "string" },
+        "mirror": { "description": "Mirror axis line on the opposite side.", "type": ["boolean", "string"] },
+        "range": { "description": "Axis range [min, max].", "type": "array" },
+        "autorange": { "description": "Auto-range axis.", "type": ["boolean", "string"] }
+      }
+    },
+    "font": {
+      "type": "object",
+      "properties": {
+        "family": { "description": "Font family, e.g. 'Arial, sans-serif' or 'Times New Roman, serif'.", "type": "string" },
+        "size": { "description": "Base font size in px.", "type": "number" },
+        "color": { "description": "Base text color.", "type": "string" }
+      }
+    },
+    "margin": {
+      "type": "object",
+      "description": "Plot margins in px.",
+      "properties": {
+        "l": { "description": "Left margin.", "type": "number" },
+        "r": { "description": "Right margin.", "type": "number" },
+        "t": { "description": "Top margin.", "type": "number" },
+        "b": { "description": "Bottom margin.", "type": "number" }
+      }
+    },
+    "legend": {
+      "type": "object",
+      "properties": {
+        "orientation": { "description": "Legend orientation.", "type": "string", "enum": ["v", "h"] },
+        "x": { "description": "Legend x position (0–1).", "type": "number" },
+        "y": { "description": "Legend y position (0–1).", "type": "number" },
+        "bgcolor": { "description": "Legend background color.", "type": "string" }
+      }
+    },
+    "config": {
+      "type": "object",
+      "properties": {
+        "responsive": { "description": "Make chart responsive to container size.", "type": "boolean" },
+        "displayModeBar": { "description": "Show/hide the Plotly mode bar.", "type": ["boolean", "string"] },
+        "staticPlot": { "description": "Render as a static image (no interactions).", "type": "boolean" },
+        "toImageButtonOptions": {
+          "type": "object",
+          "properties": {
+            "format": { "type": "string", "enum": ["png", "svg", "jpeg", "webp"] },
+            "width": { "type": "number" },
+            "height": { "type": "number" }
+          }
+        }
+      }
+    }
+  }
+}

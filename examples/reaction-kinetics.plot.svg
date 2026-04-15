@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // Second-order reaction kinetics: 1/[A] vs time is linear
+      // Data from lab notebook 2026-04-14, run #3
+      // Rate constant k extracted from slope of linear fit
+      "data": [
+        {
+          "type": "scatter",
+          "mode": "markers",
+          "name": "Measured $[A]^{-1}$",
+          "x": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+          "y": [1.00, 1.48, 1.97, 2.51, 2.99, 3.52, 4.01, 4.53, 4.98, 5.50, 6.03],
+          "marker": { "size": 9, "color": "black", "symbol": "circle" },
+          "error_y": {
+            "type": "constant",
+            "value": 0.05,
+            "visible": true,
+            "color": "black",
+            "thickness": 1.5
+          }
+        },
+        {
+          // Linear fit: slope = k = 0.0502 L mol⁻¹ s⁻¹
+          "type": "scatter",
+          "mode": "lines",
+          "name": "Linear fit: $k = 0.050$ L mol$^{-1}$ s$^{-1}$",
+          "x": [0, 100],
+          "y": [1.00, 6.02],
+          "line": { "color": "#e41a1c", "width": 2, "dash": "solid" }
+        }
+      ],
+      "layout": {
+        "title": { "text": "Second-Order Kinetics: $\\frac{1}{[A]}$ vs $t$" },
+        "width": 800,
+        "height": 520,
+        "xaxis": {
+          "title": { "text": "$t$ (s)" },
+          "showgrid": true, "gridcolor": "#dddddd", "zeroline": false,
+          "showline": true, "linecolor": "black", "ticks": "outside", "mirror": true
+        },
+        "yaxis": {
+          "title": { "text": "$[A]^{-1}$ (L mol$^{-1}$)" },
+          "showgrid": true, "gridcolor": "#dddddd", "zeroline": false,
+          "showline": true, "linecolor": "black", "ticks": "outside", "mirror": true
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "white",
+        "font": { "family": "Times New Roman, serif", "color": "black", "size": 14 },
+        "legend": { "x": 0.05, "y": 0.95, "bgcolor": "rgba(255,255,255,0.8)" },
+        "margin": { "l": 70, "r": 30, "t": 60, "b": 60 }
+      }
+    }
+    ]]>
+  </metadata>
+</svg>

@@ -1,0 +1,29 @@
+{
+  // XY scatter — each point is (x, y); color-code groups with separate traces
+  "data": [
+    {
+      "type": "scatter",
+      "mode": "markers",
+      "name": "Group A",
+      "x": [1.2, 2.5, 3.1, 4.8, 5.3, 6.7],
+      "y": [4.1, 5.8, 3.9, 7.2, 6.5, 8.1],
+      "marker": { "size": 10, "color": "#4C78A8", "opacity": 0.8 }
+    },
+    {
+      "type": "scatter",
+      "mode": "markers",
+      "name": "Group B",
+      "x": [1.8, 2.9, 3.7, 4.2, 5.9, 7.1],
+      "y": [2.3, 3.7, 5.1, 4.4, 6.0, 7.8],
+      "marker": { "size": 10, "color": "#F58518", "opacity": 0.8 }
+    }
+  ],
+  "layout": {
+    "title": { "text": "Scatter Plot" },
+    "width": 800,
+    "height": 500,
+    "xaxis": { "title": { "text": "X axis" } },
+    "yaxis": { "title": { "text": "Y axis" } },
+    "showlegend": true
+  }
+}

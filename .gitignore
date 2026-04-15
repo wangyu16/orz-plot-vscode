@@ -1,0 +1,14 @@
+# Claude / project planning (local only)
+.plan/
+CLAUDE.md
+.claude/
+
+# Node dependencies
+node_modules/
+
+# Packaged extension artifact
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*

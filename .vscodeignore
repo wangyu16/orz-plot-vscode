@@ -1,0 +1,13 @@
+# Dev / AI planning files — not for users
+.plan/
+CLAUDE.md
+.claude/
+generate_icons.py
+
+# Dev tooling
+node_modules/
+*.vsix
+.git/
+.vscode/
+tsconfig.json
+esbuild.config.mjs

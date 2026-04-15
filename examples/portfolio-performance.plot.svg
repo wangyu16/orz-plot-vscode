@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // Portfolio performance vs benchmark — monthly returns
+      // Dark theme for presentation slides
+      "data": [
+        {
+          // Cumulative return of the portfolio
+          "type": "scatter",
+          "mode": "lines",
+          "name": "Portfolio",
+          "x": [
+            "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06",
+            "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12",
+            "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06"
+          ],
+          "y": [
+            100, 103.2, 107.8, 109.1, 106.4, 111.3,
+            115.7, 112.9, 109.6, 114.8, 120.5, 127.3,
+            124.1, 129.7, 135.2, 138.9, 143.6, 148.1
+          ],
+          "line": { "color": "#7ecfff", "width": 2.5 }
+        },
+        {
+          // Benchmark (index) return
+          "type": "scatter",
+          "mode": "lines",
+          "name": "Benchmark",
+          "x": [
+            "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06",
+            "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12",
+            "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06"
+          ],
+          "y": [
+            100, 101.5, 103.8, 104.6, 102.9, 106.1,
+            108.4, 106.8, 104.3, 107.6, 112.0, 117.2,
+            115.0, 118.9, 122.7, 125.1, 128.4, 131.6
+          ],
+          "line": { "color": "#ff9f4a", "width": 2, "dash": "dot" }
+        }
+      ],
+      "layout": {
+        "title": { "text": "Portfolio vs Benchmark — Cumulative Return (base 100)" },
+        "width": 900,
+        "height": 500,
+        "xaxis": {
+          "title": { "text": "Month" },
+          "tickformat": "%Y-%m",
+          "gridcolor": "#3a3a3a", "zerolinecolor": "#555555", "tickcolor": "#e0e0e0", "linecolor": "#555555"
+        },
+        "yaxis": {
+          "title": { "text": "Cumulative Return" },
+          "gridcolor": "#3a3a3a", "zerolinecolor": "#555555", "tickcolor": "#e0e0e0", "linecolor": "#555555",
+          "tickformat": ".0f"
+        },
+        "paper_bgcolor": "#1e1e1e",
+        "plot_bgcolor": "#1e1e1e",
+        "font": { "family": "Arial, sans-serif", "color": "#e0e0e0", "size": 13 },
+        "legend": { "bgcolor": "#2a2a2a", "bordercolor": "#555555", "borderwidth": 1 },
+        "margin": { "l": 70, "r": 30, "t": 60, "b": 80 }
+      }
+    }
+    ]]>
+  </metadata>
+</svg>

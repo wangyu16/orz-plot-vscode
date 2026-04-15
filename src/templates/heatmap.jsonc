@@ -1,0 +1,26 @@
+{
+  // 2D heatmap — z[i][j] is the value at row i, column j
+  // Change "colorscale" to any of: Viridis, Plasma, Inferno, Blues, Reds, RdBu, etc.
+  "data": [
+    {
+      "type": "heatmap",
+      "x": ["A", "B", "C", "D", "E"],
+      "y": ["Row 1", "Row 2", "Row 3", "Row 4"],
+      "z": [
+        [1, 5, 3, 8, 2],
+        [4, 9, 7, 2, 6],
+        [8, 3, 5, 1, 9],
+        [2, 7, 4, 6, 3]
+      ],
+      "colorscale": "Viridis",
+      "showscale": true
+    }
+  ],
+  "layout": {
+    "title": { "text": "Heatmap" },
+    "width": 800,
+    "height": 500,
+    "xaxis": { "title": { "text": "Column" } },
+    "yaxis": { "title": { "text": "Row" } }
+  }
+}

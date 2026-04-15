@@ -1,0 +1,21 @@
+{
+  // Pie chart — set "hole": 0.4 to make it a donut
+  "data": [
+    {
+      "type": "pie",
+      "labels": ["Slice A", "Slice B", "Slice C", "Slice D", "Slice E"],
+      "values": [35, 25, 20, 12, 8],
+      "hole": 0,
+      "textinfo": "label+percent",
+      "marker": {
+        "colors": ["#4C78A8", "#F58518", "#54A24B", "#E45756", "#B279A2"]
+      }
+    }
+  ],
+  "layout": {
+    "title": { "text": "Pie Chart" },
+    "width": 800,
+    "height": 500,
+    "showlegend": true
+  }
+}

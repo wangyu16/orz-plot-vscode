@@ -1,0 +1,52 @@
+{
+  "name": "orz-plot",
+  "displayName": "Orz Plot",
+  "description": "Create and edit .plot.html and .plot.svg files with embedded Plotly chart source, with SVG and HTML export",
+  "version": "1.0.0",
+  "publisher": "yuwang26",
+  "author": {
+    "name": "Yu Wang",
+    "email": "yuwang@orz.how"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangyu16/orz-plot-vscode.git"
+  },
+  "icon": "assets/icon-dark-theme.png",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Visualization", "Other"],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "orzPlot.chartEditor",
+        "displayName": "Plot Chart Editor",
+        "selector": [{ "filenamePattern": "*.plot.html" }, { "filenamePattern": "*.plot.svg" }],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "package": "vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.3",
+    "jsonc-parser": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/plotly.js": "^2.12.0",
+    "@types/vscode": "^1.74.0",
+    "@vscode/vsce": "^3.0.0",
+    "esbuild": "^0.24.0",
+    "mathjax": "^3.2.2",
+    "monaco-editor": "^0.52.0",
+    "plotly.js-basic-dist-min": "^2.35.0",
+    "typescript": "^5.7.0"
+  }
+}

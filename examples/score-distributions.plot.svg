@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // Distribution of exam scores for three cohorts
+      // Seaborn theme — good for exploratory data work
+      // Overlay three histograms with opacity to compare distributions
+      "data": [
+        {
+          "type": "histogram",
+          "name": "Cohort A (n=120)",
+          "x": [
+            52, 55, 58, 60, 61, 62, 63, 63, 64, 65, 65, 66, 66, 67, 67, 68, 68, 68,
+            69, 69, 70, 70, 70, 71, 71, 71, 72, 72, 72, 73, 73, 74, 74, 75, 75, 75,
+            76, 76, 77, 77, 78, 78, 79, 80, 80, 81, 82, 83, 84, 86, 88, 90, 92, 95
+          ],
+          "nbinsx": 15,
+          "opacity": 0.65,
+          "marker": { "color": "#4C78A8" }
+        },
+        {
+          "type": "histogram",
+          "name": "Cohort B (n=120)",
+          "x": [
+            60, 63, 65, 67, 68, 69, 70, 71, 71, 72, 72, 73, 73, 73, 74, 74, 74, 75,
+            75, 75, 76, 76, 76, 76, 77, 77, 77, 78, 78, 78, 79, 79, 80, 80, 80, 81,
+            81, 82, 82, 83, 83, 84, 84, 85, 85, 86, 87, 88, 89, 90, 91, 93, 95, 97
+          ],
+          "nbinsx": 15,
+          "opacity": 0.65,
+          "marker": { "color": "#F58518" }
+        },
+        {
+          "type": "histogram",
+          "name": "Cohort C (n=120)",
+          "x": [
+            45, 48, 50, 53, 55, 57, 58, 59, 60, 61, 62, 63, 63, 64, 64, 65, 65, 66,
+            67, 68, 68, 69, 70, 70, 71, 72, 72, 73, 73, 74, 75, 75, 76, 77, 78, 79,
+            79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 94, 95, 97, 99
+          ],
+          "nbinsx": 15,
+          "opacity": 0.65,
+          "marker": { "color": "#54A24B" }
+        }
+      ],
+      "layout": {
+        "title": { "text": "Exam Score Distributions by Cohort" },
+        "width": 820,
+        "height": 500,
+        "barmode": "overlay",
+        "xaxis": {
+          "title": { "text": "Score (out of 100)" },
+          "showgrid": true, "gridcolor": "white", "zeroline": false, "showline": false,
+          "range": [40, 105]
+        },
+        "yaxis": {
+          "title": { "text": "Count" },
+          "showgrid": true, "gridcolor": "white", "zeroline": false, "showline": false
+        },
+        "paper_bgcolor": "#eaeaf2",
+        "plot_bgcolor": "#eaeaf2",
+        "font": { "family": "Arial, sans-serif", "color": "#333333", "size": 13 },
+        "bargap": 0.05,
+        "legend": { "x": 0.78, "y": 0.95, "bgcolor": "rgba(234,234,242,0.9)" },
+        "margin": { "l": 60, "r": 30, "t": 60, "b": 60 }
+      }
+    }
+    ]]>
+  </metadata>
+</svg>

@@ -1,0 +1,28 @@
+{
+  // Grouped bar chart — edit "x" for categories, "y" for values
+  "data": [
+    {
+      "type": "bar",
+      "name": "Group A",
+      "x": ["Category 1", "Category 2", "Category 3", "Category 4"],
+      "y": [42, 18, 35, 27],
+      "marker": { "color": "#4C78A8" }
+    },
+    {
+      "type": "bar",
+      "name": "Group B",
+      "x": ["Category 1", "Category 2", "Category 3", "Category 4"],
+      "y": [29, 44, 21, 38],
+      "marker": { "color": "#F58518" }
+    }
+  ],
+  "layout": {
+    "title": { "text": "Grouped Bar Chart" },
+    "width": 800,
+    "height": 500,
+    "barmode": "group",
+    "xaxis": { "title": { "text": "Category" } },
+    "yaxis": { "title": { "text": "Value" } },
+    "showlegend": true
+  }
+}

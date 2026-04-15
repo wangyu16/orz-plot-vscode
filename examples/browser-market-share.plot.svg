@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // Global browser market share, Dec 2025 (illustrative)
+      // Donut chart: hole = 0.45
+      "data": [
+        {
+          "type": "pie",
+          "labels": ["Chrome", "Safari", "Edge", "Firefox", "Samsung Internet", "Other"],
+          "values": [65.1, 18.7, 5.3, 3.2, 2.6, 5.1],
+          "hole": 0.45,
+          "textinfo": "label+percent",
+          "textposition": "outside",
+          "marker": {
+            "colors": ["#4285F4", "#34A853", "#0078D4", "#FF6611", "#1428A0", "#999999"],
+            "line": { "color": "white", "width": 2 }
+          },
+          "sort": false
+        }
+      ],
+      "layout": {
+        "title": { "text": "Global Browser Market Share — Dec 2025" },
+        "width": 700,
+        "height": 520,
+        "paper_bgcolor": "#f8f9fa",
+        "plot_bgcolor": "#f8f9fa",
+        "font": { "family": "Georgia, serif", "color": "#555555", "size": 13 },
+        "legend": { "orientation": "v", "x": 1.0, "y": 0.5 },
+        "margin": { "l": 20, "r": 120, "t": 60, "b": 20 },
+        "annotations": [
+          {
+            // Label in the donut hole
+            "text": "5.3B<br>users",
+            "x": 0.5, "y": 0.5,
+            "font": { "size": 16, "color": "#333333", "family": "Georgia, serif" },
+            "showarrow": false
+          }
+        ]
+      }
+    }
+    ]]>
+  </metadata>
+</svg>

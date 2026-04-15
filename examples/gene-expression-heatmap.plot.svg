@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // Gene expression heatmap (log2 fold-change vs control)
+      // Rows: genes, Columns: treatment conditions
+      // Red = upregulated, Blue = downregulated
+      "data": [
+        {
+          "type": "heatmap",
+          "y": ["BRCA1", "TP53", "EGFR", "MYC", "VEGFA", "CDK4", "PTEN", "RB1"],
+          "x": ["Control", "Drug A\n1μM", "Drug A\n10μM", "Drug B\n1μM", "Drug B\n10μM", "Combo"],
+          "z": [
+            [ 0.0,  1.2,  2.8, -0.3,  0.5,  3.1],
+            [ 0.0, -0.8, -2.1,  1.4,  2.9, -1.5],
+            [ 0.0,  2.1,  3.9,  0.7,  1.2,  4.2],
+            [ 0.0,  1.8,  3.2, -1.1, -2.3,  2.7],
+            [ 0.0,  0.4,  1.1,  2.5,  3.8,  3.3],
+            [ 0.0, -1.2, -2.9,  0.9,  1.7, -2.1],
+            [ 0.0,  0.9,  1.8, -0.6, -1.4,  1.4],
+            [ 0.0, -0.5, -1.3,  1.1,  2.2, -0.9]
+          ],
+          "colorscale": "RdBu",
+          "reversescale": true, // red = up, blue = down
+          "zmid": 0,
+          "showscale": true,
+          "colorbar": { "title": { "text": "log<sub>2</sub>FC" } }
+        }
+      ],
+      "layout": {
+        "title": { "text": "Gene Expression: log<sub>2</sub> Fold-Change vs Control" },
+        "width": 820,
+        "height": 520,
+        "xaxis": { "title": { "text": "Treatment Condition" }, "side": "bottom" },
+        "yaxis": { "title": { "text": "Gene" }, "autorange": "reversed" },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "white",
+        "font": { "family": "Arial, sans-serif", "color": "#222222", "size": 13 },
+        "margin": { "l": 80, "r": 80, "t": 60, "b": 80 }
+      }
+    }
+    ]]>
+  </metadata>
+</svg>

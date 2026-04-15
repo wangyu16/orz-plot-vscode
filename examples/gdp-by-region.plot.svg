@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <metadata id="orz-chart-meta">
+    <![CDATA[
+    {
+      // GDP per capita comparison across regions, 2010–2023
+      // Source: World Bank Open Data (illustrative values)
+      // Units: USD thousands (constant 2015 prices)
+      "data": [
+        {
+          "type": "scatter",
+          "mode": "lines+markers",
+          "name": "East Asia",
+          "x": [2010, 2012, 2014, 2016, 2018, 2020, 2022, 2023],
+          "y": [8.1, 9.4, 10.8, 12.1, 13.9, 13.2, 15.7, 16.8],
+          "line": { "color": "#4C78A8", "width": 2.5 },
+          "marker": { "size": 7 }
+        },
+        {
+          "type": "scatter",
+          "mode": "lines+markers",
+          "name": "South Asia",
+          "x": [2010, 2012, 2014, 2016, 2018, 2020, 2022, 2023],
+          "y": [1.4, 1.6, 1.8, 2.0, 2.3, 2.1, 2.6, 2.9],
+          "line": { "color": "#F58518", "width": 2.5 },
+          "marker": { "size": 7 }
+        },
+        {
+          "type": "scatter",
+          "mode": "lines+markers",
+          "name": "Latin America",
+          "x": [2010, 2012, 2014, 2016, 2018, 2020, 2022, 2023],
+          "y": [8.4, 9.1, 9.3, 8.8, 9.0, 7.9, 9.2, 9.8],
+          "line": { "color": "#54A24B", "width": 2.5 },
+          "marker": { "size": 7 }
+        },
+        {
+          "type": "scatter",
+          "mode": "lines+markers",
+          "name": "Sub-Saharan Africa",
+          "x": [2010, 2012, 2014, 2016, 2018, 2020, 2022, 2023],
+          "y": [1.6, 1.8, 1.9, 1.8, 1.9, 1.7, 1.9, 2.0],
+          "line": { "color": "#E45756", "width": 2.5 },
+          "marker": { "size": 7 }
+        }
+      ],
+      "layout": {
+        "title": { "text": "GDP per Capita by Region (USD thousands, 2015 prices)" },
+        "width": 860,
+        "height": 500,
+        "xaxis": {
+          "title": { "text": "Year" },
+          "tickformat": "d", // integer year labels
+          "showgrid": false, "zeroline": false, "showline": true, "linecolor": "#cccccc", "ticks": "outside"
+        },
+        "yaxis": {
+          "title": { "text": "GDP per Capita (USD thousands)" },
+          "showgrid": false, "zeroline": false, "showline": true, "linecolor": "#cccccc", "ticks": "outside"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "white",
+        "font": { "family": "Arial, sans-serif", "color": "#333333", "size": 13 },
+        "legend": { "orientation": "h", "x": 0.5, "y": -0.15 },
+        "margin": { "l": 70, "r": 30, "t": 60, "b": 80 }
+      }
+    }
+    ]]>
+  </metadata>
+</svg>
